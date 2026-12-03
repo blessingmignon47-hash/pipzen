@@ -1,6 +1,6 @@
 {
  "application": "PipZen",
- "misAJour": "2026-12-02T08:03:29.454Z",
+ "misAJour": "2026-12-03T10:20:22.033Z",
  "departDemo": "2026-11-25",
  "compteDemo": 50000,
  "risquePct": 1,
@@ -21,8 +21,8 @@
  "marches": [
   {
    "marche": "EUR/USD",
-   "jour": "2026-12-01",
-   "prix": 1.0866,
+   "jour": "2026-12-02",
+   "prix": 1.08378,
    "vote": -6,
    "avis": [
     {
@@ -50,12 +50,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00727
+   "variationJour": 0.00705
   },
   {
    "marche": "GBP/USD",
-   "jour": "2026-12-01",
-   "prix": 1.30186,
+   "jour": "2026-12-02",
+   "prix": 1.29779,
    "vote": -6,
    "avis": [
     {
@@ -83,21 +83,21 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00804
+   "variationJour": 0.00764
   },
   {
    "marche": "USD/JPY",
-   "jour": "2026-12-01",
-   "prix": 160.888,
-   "vote": 0,
+   "jour": "2026-12-02",
+   "prix": 160.445,
+   "vote": 6,
    "avis": [
     {
      "nom": "Cassure 20 jours",
-     "avis": -1
+     "avis": 1
     },
     {
      "nom": "Cassure 55 jours",
-     "avis": -1
+     "avis": 1
     },
     {
      "nom": "Moyennes 20/100 jours",
@@ -113,15 +113,15 @@
     },
     {
      "nom": "Élan 6 mois",
-     "avis": -1
+     "avis": 1
     }
    ],
-   "variationJour": 0.802
+   "variationJour": 0.902
   },
   {
    "marche": "Or (XAU/USD)",
-   "jour": "2026-12-01",
-   "prix": 3635.8,
+   "jour": "2026-12-02",
+   "prix": 3744,
    "vote": -6,
    "avis": [
     {
@@ -149,7 +149,7 @@
      "avis": -1
     }
    ],
-   "variationJour": 116.41
+   "variationJour": 115.91
   }
  ],
  "demo": {
@@ -163,8 +163,8 @@
     "stop": 1.11931,
     "confiance": 6,
     "ecartStop": 0.022263610616429647,
-    "prixActuel": 1.0866,
-    "Rlatent": 0.46,
+    "prixActuel": 1.08378,
+    "Rlatent": 0.59,
     "sortieAnnoncee": false
    },
    {
@@ -176,8 +176,21 @@
     "stop": 1.33782,
     "confiance": 6,
     "ecartStop": 0.026672832057468315,
-    "prixActuel": 1.30186,
-    "Rlatent": 0.34,
+    "prixActuel": 1.29779,
+    "Rlatent": 0.49,
+    "sortieAnnoncee": false
+   },
+   {
+    "marche": "USD/JPY",
+    "sens": 1,
+    "jourSignal": "2026-12-02",
+    "jourEntree": "2026-12-03",
+    "entree": 160.76,
+    "stop": 158.054,
+    "confiance": 6,
+    "ecartStop": 2.7058779272372817,
+    "prixActuel": 160.445,
+    "Rlatent": -0.12,
     "sortieAnnoncee": false
    },
    {
@@ -189,8 +202,8 @@
     "stop": 3946.28,
     "confiance": 6,
     "ecartStop": 355.978545853523,
-    "prixActuel": 3635.8,
-    "Rlatent": -0.13,
+    "prixActuel": 3744,
+    "Rlatent": -0.43,
     "sortieAnnoncee": false
    }
   ],
@@ -201,7 +214,7 @@
    "gagnantes": 0,
    "reussitePct": 0,
    "resultatPct": 0,
-   "latentPct": 0.7,
+   "latentPct": 0.5,
    "chuteMaxPct": 0,
    "parAnnee": [],
    "courbe": []
@@ -1606,6 +1619,7 @@
   "ouverture:GBP/USD:2026-11-26",
   "ouverture:Or (XAU/USD):2026-11-26",
   "ouverture:Or (XAU/USD):2026-11-27",
-  "ouverture:Or (XAU/USD):2026-11-28"
+  "ouverture:Or (XAU/USD):2026-11-28",
+  "ouverture:USD/JPY:2026-12-03"
  ]
 }
