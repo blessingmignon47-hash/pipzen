@@ -1,6 +1,6 @@
 {
  "application": "PipZen",
- "misAJour": "2026-12-05T01:02:31.166Z",
+ "misAJour": "2026-12-05T15:45:13.486Z",
  "departDemo": "2026-11-25",
  "compteDemo": 50000,
  "risquePct": 1,
@@ -121,12 +121,12 @@
   {
    "marche": "Or (XAU/USD)",
    "jour": "2026-12-04",
-   "prix": 3820.1,
-   "vote": -5,
+   "prix": 3783.3,
+   "vote": -6,
    "avis": [
     {
      "nom": "Cassure 20 jours",
-     "avis": 0
+     "avis": -1
     },
     {
      "nom": "Cassure 55 jours",
@@ -202,8 +202,8 @@
     "stop": 3946.28,
     "confiance": 6,
     "ecartStop": 355.978545853523,
-    "prixActuel": 3820.1,
-    "Rlatent": -0.65,
+    "prixActuel": 3783.3,
+    "Rlatent": -0.54,
     "sortieAnnoncee": false
    }
   ],
@@ -214,7 +214,7 @@
    "gagnantes": 0,
    "reussitePct": 0,
    "resultatPct": 0,
-   "latentPct": 0.7,
+   "latentPct": 0.8,
    "chuteMaxPct": 0,
    "parAnnee": [],
    "courbe": []
