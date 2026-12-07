@@ -1,6 +1,6 @@
 {
  "application": "PipZen",
- "misAJour": "2026-12-05T15:45:13.486Z",
+ "misAJour": "2026-12-07T19:50:23.548Z",
  "departDemo": "2026-11-25",
  "compteDemo": 50000,
  "risquePct": 1,
@@ -22,7 +22,7 @@
   {
    "marche": "EUR/USD",
    "jour": "2026-12-04",
-   "prix": 1.08131,
+   "prix": 1.08731,
    "vote": -6,
    "avis": [
     {
@@ -55,7 +55,7 @@
   {
    "marche": "GBP/USD",
    "jour": "2026-12-04",
-   "prix": 1.29658,
+   "prix": 1.29965,
    "vote": -6,
    "avis": [
     {
@@ -88,7 +88,7 @@
   {
    "marche": "USD/JPY",
    "jour": "2026-12-04",
-   "prix": 160.935,
+   "prix": 160.325,
    "vote": 6,
    "avis": [
     {
@@ -121,7 +121,7 @@
   {
    "marche": "Or (XAU/USD)",
    "jour": "2026-12-04",
-   "prix": 3783.3,
+   "prix": 3787.3,
    "vote": -6,
    "avis": [
     {
@@ -163,8 +163,8 @@
     "stop": 1.11931,
     "confiance": 6,
     "ecartStop": 0.022263610616429647,
-    "prixActuel": 1.08131,
-    "Rlatent": 0.7,
+    "prixActuel": 1.08731,
+    "Rlatent": 0.43,
     "sortieAnnoncee": false
    },
    {
@@ -176,8 +176,8 @@
     "stop": 1.33782,
     "confiance": 6,
     "ecartStop": 0.026672832057468315,
-    "prixActuel": 1.29658,
-    "Rlatent": 0.54,
+    "prixActuel": 1.29965,
+    "Rlatent": 0.42,
     "sortieAnnoncee": false
    },
    {
@@ -189,8 +189,8 @@
     "stop": 157.946,
     "confiance": 6,
     "ecartStop": 2.7058779272372817,
-    "prixActuel": 160.935,
-    "Rlatent": 0.1,
+    "prixActuel": 160.325,
+    "Rlatent": -0.13,
     "sortieAnnoncee": false
    },
    {
@@ -202,8 +202,8 @@
     "stop": 3946.28,
     "confiance": 6,
     "ecartStop": 355.978545853523,
-    "prixActuel": 3783.3,
-    "Rlatent": -0.54,
+    "prixActuel": 3787.3,
+    "Rlatent": -0.55,
     "sortieAnnoncee": false
    }
   ],
@@ -214,7 +214,7 @@
    "gagnantes": 0,
    "reussitePct": 0,
    "resultatPct": 0,
-   "latentPct": 0.8,
+   "latentPct": 0.2,
    "chuteMaxPct": 0,
    "parAnnee": [],
    "courbe": []
