@@ -1,6 +1,6 @@
 {
  "application": "PipZen",
- "misAJour": "2026-12-07T19:50:23.548Z",
+ "misAJour": "2026-12-08T06:46:52.369Z",
  "departDemo": "2026-11-25",
  "compteDemo": 50000,
  "risquePct": 1,
@@ -21,7 +21,7 @@
  "marches": [
   {
    "marche": "EUR/USD",
-   "jour": "2026-12-04",
+   "jour": "2026-12-07",
    "prix": 1.08731,
    "vote": -6,
    "avis": [
@@ -50,12 +50,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00685
+   "variationJour": 0.0068
   },
   {
    "marche": "GBP/USD",
-   "jour": "2026-12-04",
-   "prix": 1.29965,
+   "jour": "2026-12-07",
+   "prix": 1.29911,
    "vote": -6,
    "avis": [
     {
@@ -83,12 +83,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00773
+   "variationJour": 0.0075
   },
   {
    "marche": "USD/JPY",
-   "jour": "2026-12-04",
-   "prix": 160.325,
+   "jour": "2026-12-07",
+   "prix": 160.456,
    "vote": 6,
    "avis": [
     {
@@ -116,12 +116,12 @@
      "avis": 1
     }
    ],
-   "variationJour": 0.877
+   "variationJour": 0.863
   },
   {
    "marche": "Or (XAU/USD)",
-   "jour": "2026-12-04",
-   "prix": 3787.3,
+   "jour": "2026-12-07",
+   "prix": 3807.9,
    "vote": -6,
    "avis": [
     {
@@ -149,7 +149,7 @@
      "avis": -1
     }
    ],
-   "variationJour": 123.03
+   "variationJour": 118.57
   }
  ],
  "demo": {
@@ -176,8 +176,8 @@
     "stop": 1.33782,
     "confiance": 6,
     "ecartStop": 0.026672832057468315,
-    "prixActuel": 1.29965,
-    "Rlatent": 0.42,
+    "prixActuel": 1.29911,
+    "Rlatent": 0.44,
     "sortieAnnoncee": false
    },
    {
@@ -189,8 +189,8 @@
     "stop": 157.946,
     "confiance": 6,
     "ecartStop": 2.7058779272372817,
-    "prixActuel": 160.325,
-    "Rlatent": -0.13,
+    "prixActuel": 160.456,
+    "Rlatent": -0.08,
     "sortieAnnoncee": false
    },
    {
@@ -202,8 +202,8 @@
     "stop": 3946.28,
     "confiance": 6,
     "ecartStop": 355.978545853523,
-    "prixActuel": 3787.3,
-    "Rlatent": -0.55,
+    "prixActuel": 3807.9,
+    "Rlatent": -0.61,
     "sortieAnnoncee": false
    }
   ],
