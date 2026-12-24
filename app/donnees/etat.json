@@ -1,6 +1,6 @@
 {
  "application": "PipZen",
- "misAJour": "2026-12-23T19:59:43.590Z",
+ "misAJour": "2026-12-24T00:28:12.803Z",
  "departDemo": "2026-11-25",
  "compteDemo": 50000,
  "risquePct": 1,
@@ -21,7 +21,7 @@
  "marches": [
   {
    "marche": "EUR/USD",
-   "jour": "2026-12-22",
+   "jour": "2026-12-23",
    "prix": 1.06769,
    "vote": -6,
    "avis": [
@@ -50,12 +50,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00708
+   "variationJour": 0.00681
   },
   {
    "marche": "GBP/USD",
-   "jour": "2026-12-22",
-   "prix": 1.27483,
+   "jour": "2026-12-23",
+   "prix": 1.2751,
    "vote": -6,
    "avis": [
     {
@@ -83,12 +83,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00808
+   "variationJour": 0.00794
   },
   {
    "marche": "USD/JPY",
-   "jour": "2026-12-22",
-   "prix": 161.862,
+   "jour": "2026-12-23",
+   "prix": 161.767,
    "vote": 4,
    "avis": [
     {
@@ -116,12 +116,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.793
+   "variationJour": 0.759
   },
   {
    "marche": "Or (XAU/USD)",
    "jour": "2026-12-22",
-   "prix": 3623.3,
+   "prix": 3633,
    "vote": -6,
    "avis": [
     {
@@ -176,8 +176,8 @@
     "stop": 1.33782,
     "confiance": 6,
     "ecartStop": 0.026672832057468315,
-    "prixActuel": 1.27483,
-    "Rlatent": 1.35,
+    "prixActuel": 1.2751,
+    "Rlatent": 1.34,
     "sortieAnnoncee": false
    },
    {
@@ -189,8 +189,8 @@
     "stop": 157.946,
     "confiance": 6,
     "ecartStop": 2.7058779272372817,
-    "prixActuel": 161.862,
-    "Rlatent": 0.44,
+    "prixActuel": 161.767,
+    "Rlatent": 0.4,
     "sortieAnnoncee": false
    },
    {
@@ -202,8 +202,8 @@
     "stop": 3946.28,
     "confiance": 6,
     "ecartStop": 355.978545853523,
-    "prixActuel": 3623.3,
-    "Rlatent": -0.09,
+    "prixActuel": 3633,
+    "Rlatent": -0.12,
     "sortieAnnoncee": false
    }
   ],
@@ -214,7 +214,7 @@
    "gagnantes": 0,
    "reussitePct": 0,
    "resultatPct": 0,
-   "latentPct": 3,
+   "latentPct": 2.9,
    "chuteMaxPct": 0,
    "parAnnee": [],
    "courbe": []
