@@ -1,6 +1,6 @@
 {
  "application": "PipZen",
- "misAJour": "2026-12-24T00:28:12.803Z",
+ "misAJour": "2026-12-24T14:00:55.156Z",
  "departDemo": "2026-11-25",
  "compteDemo": 50000,
  "risquePct": 1,
@@ -22,7 +22,7 @@
   {
    "marche": "EUR/USD",
    "jour": "2026-12-23",
-   "prix": 1.06769,
+   "prix": 1.07032,
    "vote": -6,
    "avis": [
     {
@@ -55,7 +55,7 @@
   {
    "marche": "GBP/USD",
    "jour": "2026-12-23",
-   "prix": 1.2751,
+   "prix": 1.27859,
    "vote": -6,
    "avis": [
     {
@@ -88,7 +88,7 @@
   {
    "marche": "USD/JPY",
    "jour": "2026-12-23",
-   "prix": 161.767,
+   "prix": 161.95,
    "vote": 4,
    "avis": [
     {
@@ -120,8 +120,8 @@
   },
   {
    "marche": "Or (XAU/USD)",
-   "jour": "2026-12-22",
-   "prix": 3633,
+   "jour": "2026-12-23",
+   "prix": 3657.9,
    "vote": -6,
    "avis": [
     {
@@ -149,7 +149,7 @@
      "avis": -1
     }
    ],
-   "variationJour": 101.24
+   "variationJour": 97.37
   }
  ],
  "demo": {
@@ -163,8 +163,8 @@
     "stop": 1.11931,
     "confiance": 6,
     "ecartStop": 0.022263610616429647,
-    "prixActuel": 1.06769,
-    "Rlatent": 1.31,
+    "prixActuel": 1.07032,
+    "Rlatent": 1.19,
     "sortieAnnoncee": false
    },
    {
@@ -176,8 +176,8 @@
     "stop": 1.33782,
     "confiance": 6,
     "ecartStop": 0.026672832057468315,
-    "prixActuel": 1.2751,
-    "Rlatent": 1.34,
+    "prixActuel": 1.27859,
+    "Rlatent": 1.21,
     "sortieAnnoncee": false
    },
    {
@@ -189,8 +189,8 @@
     "stop": 157.946,
     "confiance": 6,
     "ecartStop": 2.7058779272372817,
-    "prixActuel": 161.767,
-    "Rlatent": 0.4,
+    "prixActuel": 161.95,
+    "Rlatent": 0.47,
     "sortieAnnoncee": false
    },
    {
@@ -202,8 +202,8 @@
     "stop": 3946.28,
     "confiance": 6,
     "ecartStop": 355.978545853523,
-    "prixActuel": 3633,
-    "Rlatent": -0.12,
+    "prixActuel": 3657.9,
+    "Rlatent": -0.19,
     "sortieAnnoncee": false
    }
   ],
@@ -214,7 +214,7 @@
    "gagnantes": 0,
    "reussitePct": 0,
    "resultatPct": 0,
-   "latentPct": 2.9,
+   "latentPct": 2.7,
    "chuteMaxPct": 0,
    "parAnnee": [],
    "courbe": []
