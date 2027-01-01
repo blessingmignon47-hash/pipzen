@@ -1,6 +1,6 @@
 {
  "application": "PipZen",
- "misAJour": "2026-12-31T21:55:26.948Z",
+ "misAJour": "2027-01-01T15:05:14.486Z",
  "departDemo": "2026-11-25",
  "compteDemo": 50000,
  "risquePct": 1,
@@ -21,8 +21,8 @@
  "marches": [
   {
    "marche": "EUR/USD",
-   "jour": "2026-12-30",
-   "prix": 1.05441,
+   "jour": "2026-12-31",
+   "prix": 1.05519,
    "vote": -6,
    "avis": [
     {
@@ -50,12 +50,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00651
+   "variationJour": 0.00663
   },
   {
    "marche": "GBP/USD",
-   "jour": "2026-12-30",
-   "prix": 1.26672,
+   "jour": "2026-12-31",
+   "prix": 1.26669,
    "vote": -6,
    "avis": [
     {
@@ -83,12 +83,12 @@
      "avis": -1
     }
    ],
-   "variationJour": 0.00748
+   "variationJour": 0.00743
   },
   {
    "marche": "USD/JPY",
-   "jour": "2026-12-30",
-   "prix": 162.938,
+   "jour": "2026-12-31",
+   "prix": 162.55,
    "vote": 6,
    "avis": [
     {
@@ -116,12 +116,12 @@
      "avis": 1
     }
    ],
-   "variationJour": 0.765
+   "variationJour": 0.755
   },
   {
    "marche": "Or (XAU/USD)",
-   "jour": "2026-12-30",
-   "prix": 3533.6,
+   "jour": "2026-12-31",
+   "prix": 3596.7,
    "vote": -6,
    "avis": [
     {
@@ -149,7 +149,7 @@
      "avis": -1
     }
    ],
-   "variationJour": 87.63
+   "variationJour": 87.53
   }
  ],
  "demo": {
@@ -163,8 +163,8 @@
     "stop": 1.11931,
     "confiance": 6,
     "ecartStop": 0.022263610616429647,
-    "prixActuel": 1.05441,
-    "Rlatent": 1.91,
+    "prixActuel": 1.05519,
+    "Rlatent": 1.87,
     "sortieAnnoncee": false
    },
    {
@@ -176,7 +176,7 @@
     "stop": 1.33782,
     "confiance": 6,
     "ecartStop": 0.026672832057468315,
-    "prixActuel": 1.26672,
+    "prixActuel": 1.26669,
     "Rlatent": 1.66,
     "sortieAnnoncee": false
    },
@@ -189,8 +189,8 @@
     "stop": 157.946,
     "confiance": 6,
     "ecartStop": 2.7058779272372817,
-    "prixActuel": 162.938,
-    "Rlatent": 0.84,
+    "prixActuel": 162.55,
+    "Rlatent": 0.69,
     "sortieAnnoncee": false
    },
    {
@@ -202,8 +202,8 @@
     "stop": 3946.28,
     "confiance": 6,
     "ecartStop": 355.978545853523,
-    "prixActuel": 3533.6,
-    "Rlatent": 0.16,
+    "prixActuel": 3596.7,
+    "Rlatent": -0.02,
     "sortieAnnoncee": false
    }
   ],
@@ -214,7 +214,7 @@
    "gagnantes": 0,
    "reussitePct": 0,
    "resultatPct": 0,
-   "latentPct": 4.6,
+   "latentPct": 4.2,
    "chuteMaxPct": 0,
    "parAnnee": [],
    "courbe": []
